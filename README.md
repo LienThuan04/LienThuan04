@@ -61,7 +61,7 @@
     </picture>
   </a>
   &nbsp;
-  <a href="https://x.com/harmanlian">
+  <a href="https://x.com/LianHarman">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="https://img.shields.io/badge/X_(Twitter)-f0f6fc?style=flat-square&logo=x&logoColor=1f2328" />
       <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/X_(Twitter)-1f2328?style=flat-square&logo=x&logoColor=ffffff" />
